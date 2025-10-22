@@ -11,4 +11,4 @@ class System_manager:
     @notify(message = 'System status change!')
     def change_status(self,s):
         self.status = self.status_dic[s]
-       # return self.status
+      
